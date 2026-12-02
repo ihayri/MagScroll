@@ -16,7 +16,7 @@ This repository contains the MagScroll™ companion app, firmware files, documen
 
 MagScroll™ is back on Kickstarter.
 
-👉 **[MagScroll™ — Smooth, Precise Computer Control](https://www.kickstarter.com/projects/ihayri1/magscroll-smooth-precise-computer-control)**
+👉 [**MagScroll™ — Smooth, Precise Computer Control**](https://www.kickstarter.com/projects/ihayri1/magscroll-smooth-precise-computer-control)
 
 The MagScroll™ Kickstarter campaign is now LIVE! You can support the project and follow its progress here.
 
@@ -34,11 +34,9 @@ These short animations demonstrate how MagScroll provides smooth, precise contro
 
 ![MagScroll zooming into an image](images/02_zooming.gif)
 
-
 ### Code Scrolling
 
 ![MagScroll scrolling through code](images/03_code.gif)
-
 
 ---
 
@@ -52,32 +50,32 @@ https://youtu.be/Pd_zzcSXB4o
 
 ---
 
-													
+## 🆕 MagScroll 3D – 3D Navigation & CAD Control
 
-																											 
+MagScroll now has an additional firmware option that expands its capabilities into 3D navigation and control.
 
-																																		 
+The **MagScroll 3D Controller** combines the magnetic rotary encoder with tilt detection to provide intuitive control in 3D applications.
 
-			
+### Features
 
-												   
-														
-															  
-																 
-																								
+- **Orbit:** Tilt MagScroll to rotate your 3D view.
+- **Pan:** Tilt MagScroll to move around your workspace.
+- **Zoom:** Rotate the magnetic knob for precise zoom control.
+- **Mode switching:** Double-tap to switch between Orbit and Pan.
+- **LED feedback:** The built-in LEDs indicate the current operating mode and controller status.
 
-																																			   
+MagScroll 3D can be used with CAD software, 3D modelling applications, animation tools and other software that supports mouse-based navigation.
 
-																																							  
+**No additional hardware is required.** This is an alternative firmware for the existing MagScroll device. Your standard MagScroll firmware remains available.
 
-						 
+### Download MagScroll 3D
 
-																						
-																								 
+- [MagScroll 3D Controller – Source Code (.ino)](Firmware/MagScroll3D/MagScroll3D.ino)
+- [MagScroll 3D Controller – Precompiled Firmware (.hex)](Firmware/MagScroll3D/MagScroll3D.hex)
 
-																									 
+The precompiled HEX file allows you to flash the firmware without compiling the source code yourself.
 
-   
+---
 
 ## 🎉 Thank You to All Backers
 
@@ -93,7 +91,7 @@ The current Kickstarter campaign is funding the next production run of MagScroll
 
 You can find the MagScroll™ user manual here:
 
-👉 **[MagScroll User Manual](MagScroll_User_Manual.pdf)**
+👉 [**MagScroll User Manual**](MagScroll_User_Manual.pdf)
 
 ---
 
@@ -118,12 +116,12 @@ The Firmware folder also contains dedicated firmware files for other MagScroll f
 - **MagVLCSeek.hex** – VLC media seeking
 - **MagVolume.hex** – Volume control
 
-																					 
+The optional **MagScroll 3D Controller** is available as a separate firmware version:
 
-												   
-															
+- **MagScroll3D.ino** – 3D Controller source code
+- **MagScroll3D.hex** – Precompiled 3D Controller firmware
 
-																																										  
+The standard firmware and the 3D Controller firmware are separate versions with different functions. Installing one replaces the firmware currently running on the device.
 
 Firmware included inside older zipped companion app packages may be older versions and is kept for compatibility.
 
@@ -152,7 +150,7 @@ If you encounter any problems, the more detailed information you can provide, th
 - **MagScrollAppV6.zip** – Latest test version of the companion app.
 - **MagScrollAppV5.zip** – Alternative version if you encounter issues.
 - **MagScrollTest.zip** – Test version of the companion app.
-- **Firmware/** – Compiled firmware files for updating your MagScroll™ device.
+- **Firmware/** – Firmware files for updating your MagScroll™ device, including the optional 3D Controller.
 - **Documentation/** – Setup instructions and usage notes.
 - **MagScroll_User_Manual.pdf** – User manual.
 
@@ -170,7 +168,7 @@ Your feedback helps improve MagScroll™.
 
 Follow the current Kickstarter campaign for updates and information about the next production run:
 
-👉 **[MagScroll™ — Smooth, Precise Computer Control](https://www.kickstarter.com/projects/ihayri1/magscroll-smooth-precise-computer-control)**
+👉 [**MagScroll™ — Smooth, Precise Computer Control**](https://www.kickstarter.com/projects/ihayri1/magscroll-smooth-precise-computer-control)
 
 Thank you for being part of the MagScroll™ journey!
 
