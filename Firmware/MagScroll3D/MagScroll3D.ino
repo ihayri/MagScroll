@@ -108,7 +108,7 @@ const unsigned long DOUBLE_TAP_DEBOUNCE = 500;
 const unsigned long ZOOM_LOCK_TIME = 200;
 
 const bool INVERT_X = true;
-const bool INVERT_Y = false;
+const bool INVERT_Y = true;
 
 // ============================================================
 // OBJECTS AND VARIABLES
@@ -1187,7 +1187,7 @@ Serial.print("VBUS at boot: ");
 Serial.println((USBSTA & (1 << VBUS)) != 0 ? 1 : 0);
 
   Wire.begin();
-  Wire.setClock(100000);
+  Wire.setClock(400000);
   Wire.setTimeout(100);
 
   controlMode = ORBIT_MODE;
