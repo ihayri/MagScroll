@@ -46,7 +46,11 @@ Control your spindle speed, including turning it ON and OFF.
 
 You can see it in this video:
 
-https://youtu.be/Pd_zzcSXB4o
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Pd_zzcSXB4o">
+    <img src="https://img.youtube.com/vi/Pd_zzcSXB4o/maxresdefault.jpg" width="600" alt="MagScroll VFD Spindle Speed Control video" />
+  </a>
+</p>
 
 ---
 
@@ -58,7 +62,11 @@ The **MagScroll 3D Controller** combines the magnetic rotary encoder with tilt d
 
 See MagScroll 3D in action:
 
-https://youtu.be/dG4uTm0ilIc
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=dG4uTm0ilIc">
+    <img src="https://img.youtube.com/vi/dG4uTm0ilIc/maxresdefault.jpg" width="600" alt="MagScroll 3D demonstration video" />
+  </a>
+</p>
 
 ### Features
 
