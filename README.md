@@ -56,6 +56,10 @@ MagScroll now has an additional firmware option that expands its capabilities in
 
 The **MagScroll 3D Controller** combines the magnetic rotary encoder with tilt detection to provide intuitive control in 3D applications.
 
+See MagScroll 3D in action:
+
+https://youtu.be/dG4uTm0ilIc
+
 ### Features
 
 - **Orbit:** Tilt MagScroll to rotate your 3D view.
